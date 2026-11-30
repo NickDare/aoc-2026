@@ -1,7 +1,14 @@
 # Advent of Code 2026
 
-Each day is a standalone Go program. To start day 1:
+My Go solutions for [Advent of Code 2026](https://adventofcode.com/2026). Each day has its own folder, from `day01` to `day12`.
 
-1. Change into the folder: `cd day01`.
-2. Save your puzzle input as `input.txt` (ignored by Git).
-3. Edit `main.go` and run `go run .`.
+## Running a solution
+
+Save your puzzle input as `input.txt` beside the day's `main.go`, then run the solution from that folder. For example, for [Day 1](./day01/main.go):
+
+```sh
+cd day01
+go run .
+```
+
+Puzzle inputs are ignored by Git. The solutions use Go 1.25.4 or later.
